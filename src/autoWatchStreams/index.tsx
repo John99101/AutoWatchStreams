@@ -158,6 +158,7 @@ export default definePlugin({
     name: "AutoWatchStreams",
     description: "Automatically watches streams in one-to-one calls, group DMs, and server voice channels, and hides voice-only participants and your own screen share",
     authors: [Devs.Playmaxx],
+    enabledByDefault: true,
     settings,
 
     contextMenus: {
