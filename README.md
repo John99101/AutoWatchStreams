@@ -2,7 +2,7 @@
 
 > Vibe-coded with AI assistance. Use at your own risk. Review the source code before running the installer or using the plugin.
 
-AutoWatchStreams opens screen shares in your current Discord call. It supports one-to-one calls, group DMs, and server voice channels.
+AutoWatchStreams is a plugin for [Vencord](https://vencord.dev/) that automatically opens screen shares in your current Discord call. It supports one-to-one calls, group DMs, and server voice channels.
 
 Use **Auto Watch Streams** in the call's **⋯** menu. When enabled, it opens incoming screen shares in parallel and hides voice-only participants and your own screen share in your view. Your last On or Off choice is saved.
 
