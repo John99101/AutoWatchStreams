@@ -14,7 +14,7 @@ Use **Auto Watch Streams** in the call's **⋯** menu. When enabled, it opens in
 
 The BAT downloads the prebuilt Windows package and uses the official Vencord installer. It installs under `%LOCALAPPDATA%\AutoWatchStreams`. The plugin is enabled by default on new installs. Saved settings carry over.
 
-While this repository is private, downloads require repository access. The BAT uses GitHub credentials from Git Credential Manager if available. You can also use a fine-grained GitHub token with **Contents: Read-only** access to this repository. A public repository can be downloaded without signing in.
+You can download and run the BAT without signing into GitHub.
 
 ## Update
 
